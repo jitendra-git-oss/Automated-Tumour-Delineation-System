@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+credentials.env
+Brain_Tumor_Report.pdf

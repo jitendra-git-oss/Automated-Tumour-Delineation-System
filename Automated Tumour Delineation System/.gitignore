@@ -1,0 +1,8 @@
+@(
+*.env
+credentials.env
+*.pth
+*.pt
+__pycache__/
+*.pdf
+)

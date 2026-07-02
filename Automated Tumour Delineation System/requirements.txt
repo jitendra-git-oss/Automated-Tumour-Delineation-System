@@ -1,0 +1,13 @@
+streamlit==1.50.0
+torch
+torchvision
+timm
+pillow
+google-generativeai
+opencv-python-headless
+pandas
+python-dotenv
+fpdf
+openai
+numpy
+requests
